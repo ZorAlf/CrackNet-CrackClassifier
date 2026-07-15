@@ -14,7 +14,7 @@ TA/
 │   ├── database/          # SQLite + SQLAlchemy
 │   ├── routes/           # API endpoints
 │   ├── services/         # Inference service
-│   └── model_weights/    # Bobot model (tidak di-commit)
+│   └── model_weights/    # Bobot model (download dari Releases)
 │
 ├── src/                  # Frontend React + TypeScript
 │   ├── components/
@@ -49,6 +49,14 @@ npm run dev
 
 Buka `http://localhost:5173` di browser.
 
+### Model Bobot
+
+Download file model dari [Release v1.0.0](https://github.com/ZorAlf/CrackNet-CrackClassifier/releases/tag/v1.0.0), lalu letakkan di `backend/model_weights/`.
+
+```
+backend/model_weights/best_swin_model.pth
+```
+
 ### Backend
 
 ```bash
@@ -58,8 +66,6 @@ python app.py
 ```
 
 Backend berjalan di `http://127.0.0.1:5000`.
-
-> **Catatan:** File bobot model (`best_swin_model.pth`) tidak termasuk di repository karena ukuran filenya > 100MB. Letakkan file tersebut di `backend/model_weights/` sebelum menjalankan backend.
 
 ---
 
